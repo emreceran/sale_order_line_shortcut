@@ -1,0 +1,8 @@
+<odoo>
+    <data>
+        <record id="action_add_new_so_line_client" model="ir.actions.client">
+            <field name="name">Yeni Satır Ekle (Client Action)</field>
+            <field name="tag">sale_order_line_shortcut.click_add_product_line</field>
+        </record>
+    </data>
+</odoo>

@@ -1,0 +1,18 @@
+<odoo>
+    <data>
+        <record id="view_order_form_add_line_button" model="ir.ui.view">
+            <field name="name">sale.order.form.add.line.button</field>
+            <field name="model">sale.order</field>
+            <field name="inherit_id" ref="sale.view_order_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//header" position="inside">
+                    <button name="%(sale_order_line_shortcut.action_add_new_so_line_client)d"
+                            string="Yeni Satır Ekle (Alt+A)"
+                            type="action"
+                            class="btn-secondary"
+                            data-hotkey="a"/>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>
